@@ -3,9 +3,10 @@
 import os
 
 LINE = (
-    "Brown 2 tbsp miso in 1 tsp sesame oil, whisk into 750ml chicken stock "
-    "simmered 15 min with ginger, garlic, shiitake, add 1 tbsp soy, boil "
-    "90g ramen 2 min, top with 6½-min egg, scallions, chili crisp."
+    "While 750ml chicken stock simmers 15 min with ginger, shiitake, "
+    "brown 2 tbsp miso in 2 tsp sesame oil till nutty, whisk in, "
+    "1 tbsp soy, boil 90g ramen 2 min, top 6½-min egg, scallions, "
+    "chili crisp."
 )
 
 
