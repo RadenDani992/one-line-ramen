@@ -11,8 +11,14 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: UTF-8 text, 1-200 characters, one sentence on one line.
     assert 1 <= len(LINE) <= 200, len(LINE)
     assert "\n" not in LINE
+    assert LINE.endswith(".") and LINE.count(".") == 1
+    # Completeness: broth, noodles, seasoning, toppings, and the trick
+    # (browned miso) must all be named in the single sentence.
+    for part in ("chicken stock", "ramen", "miso", "soy", "egg"):
+        assert part in LINE, part
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
